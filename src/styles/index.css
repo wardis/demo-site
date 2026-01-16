@@ -1,0 +1,13 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* Smooth scrolling for better user experience */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Additional styling for automotive website */
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+}
